@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GreenWear - Ropa ecológica 100% algodón para toda la familia. Streetwear y deportiva sostenible con producción ética.">
+    <meta name="keywords" content="ropa ecológica, algodón orgánico, streetwear sostenible, ropa deportiva, comercio justo, GreenWear">
+    <meta name="author" content="GreenWear">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="GreenWear - Ropa Ecológica 100% Algodón">
+    <meta property="og:description" content="Streetwear y ropa deportiva sostenible para toda la familia. Producción ética y respetuosa con el medio ambiente.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://greenwear.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <title>GreenWear - Ropa Ecológica 100% Algodón | Streetwear Sostenible</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#00ff88">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="GreenWear">
+    
+    <!-- Google Fonts - Sans Serif -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Schema.org Organization -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "GreenWear",
+        "description": "Ropa ecológica 100% algodón para toda la familia",
+        "url": "https://greenwear.com",
+        "logo": "https://greenwear.com/assets/images/logo.png",
+        "sameAs": [
+            "https://facebook.com/greenwear",
+            "https://instagram.com/greenwear",
+            "https://twitter.com/greenwear"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-icon">🍪</div>
+            <div class="cookie-text">
+                <p>Utilizamos cookies para mejorar tu experiencia. <a href="#privacy">Política de privacidad</a></p>
+            </div>
+            <button id="accept-cookies" class="cookie-btn">Aceptar</button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="#inicio" class="brand-link">
+                    <span class="brand-icon">🌱</span>
+                    <span class="brand-text">GreenWear</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#catalogo" class="nav-link">Catálogo</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+            
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="search" placeholder="Buscar..." class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <button class="cart-btn" id="cart-btn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">🌿</span>
+                <span>100% Ecológico</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Ropa que</span>
+                <span class="title-line highlight">Cuida el Planeta</span>
+            </h1>
+            <p class="hero-description">
+                Descubre nuestra colección de ropa ecológica 100% algodón orgánico. 
+                Diseño moderno, producción ética y compromiso con el medio ambiente.
+            </p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" onclick="scrollToSection('catalogo')">
+                    <span>Ver Colección</span>
+                    <span class="btn-icon">→</span>
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('nosotros')">
+                    <span>Nuestra Misión</span>
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Algodón Orgánico</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">Explotación Laboral</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Sostenible</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Familia usando ropa ecológica GreenWear" class="hero-img">
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Productos Destacados</h2>
+                <p class="section-subtitle">Lo mejor de nuestra colección ecológica</p>
+            </div>
+            <div class="products-grid" id="featured-products">
+                <!-- Products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalogo" class="catalog-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Catálogo Completo</h2>
+                <p class="section-subtitle">Explora toda nuestra colección de ropa ecológica</p>
+            </div>
+            
+            <div class="catalog-layout">
+                <aside class="filters-panel">
+                    <div class="filters-header">
+                        <h3>Filtros</h3>
+                        <button class="clear-filters" id="clear-filters">Limpiar</button>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h4>Categoría</h4>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="hombres">
+                                <span class="checkmark"></span>
+                                <span>Hombres</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="mujeres">
+                                <span class="checkmark"></span>
+                                <span>Mujeres</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="ninos">
+                                <span class="checkmark"></span>
+                                <span>Niños</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="bebes">
+                                <span class="checkmark"></span>
+                                <span>Bebés</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h4>Talla</h4>
+                        <div class="size-options">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h4>Precio</h4>
+                        <div class="price-range">
+                            <input type="range" id="price-min" min="0" max="900000" value="0" class="price-slider">
+                            <input type="range" id="price-max" min="0" max="900000" value="900000" class="price-slider">
+                            <div class="price-labels">
+                                <span id="price-min-label">$0</span>
+                                <span id="price-max-label">$900.000</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                
+                <div class="products-area">
+                    <div class="products-header">
+                        <div class="products-count">
+                            <span id="products-count">0 productos</span>
+                        </div>
+                        <div class="sort-options">
+                            <select id="sort-select" class="sort-select">
+                                <option value="relevancia">Relevancia</option>
+                                <option value="precio-asc">Precio: Menor a Mayor</option>
+                                <option value="precio-desc">Precio: Mayor a Menor</option>
+                                <option value="novedad">Más Nuevos</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="products-grid" id="products-grid">
+                        <!-- Products will be loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-badge">
+                        <span class="badge-icon">🌱</span>
+                        <span>Nuestra Misión</span>
+                    </div>
+                    <h2 class="section-title">Cuidando el Futuro</h2>
+                    <p class="about-description">
+                        En GreenWear creemos que la moda puede ser una fuerza para el bien. 
+                        Cada prenda que producimos está hecha con 100% algodón orgánico certificado, 
+                        siguiendo los más altos estándares de producción ética.
+                    </p>
+                    
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon">🌿</div>
+                            <h3>Sostenibilidad</h3>
+                            <p>Materiales 100% orgánicos y procesos respetuosos con el medio ambiente</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">⚖️</div>
+                            <h3>Justicia Social</h3>
+                            <p>Salarios justos, condiciones laborales dignas y cero explotación</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">🔍</div>
+                            <h3>Transparencia</h3>
+                            <p>Cadena de suministro completamente transparente y auditada</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Equipo de GreenWear" class="about-img">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="certifications">
+                <h3>Nuestras Certificaciones</h3>
+                <div class="certifications-grid">
+                    <div class="cert-card">
+                        <div class="cert-icon">🌿</div>
+                        <h4>GOTS</h4>
+                        <p>Global Organic Textile Standard</p>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">🧪</div>
+                        <h4>OEKO-TEX</h4>
+                        <p>Libre de sustancias nocivas</p>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">🤝</div>
+                        <h4>Fair Trade</h4>
+                        <p>Comercio justo certificado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="section-badge">
+                        <span class="badge-icon">📞</span>
+                        <span>Contacto</span>
+                    </div>
+                    <h2 class="section-title">Hablemos</h2>
+                    <p class="contact-description">
+                        ¿Tienes alguna pregunta? Estamos aquí para ayudarte. 
+                        Contáctanos y descubre cómo podemos hacer que tu experiencia sea perfecta.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div class="method-info">
+                                <h4>Email</h4>
+                                <p>hola@greenwear.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div class="method-info">
+                                <h4>Teléfono</h4>
+                                <p>+34 900 123 456</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📍</div>
+                            <div class="method-info">
+                                <h4>Dirección</h4>
+                                <p>Parque El Sayago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contact-form" class="form" action="https://formspree.io/f/xwprbdep" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Enviar Mensaje</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section id="carrito" class="cart-section" style="display: none;">
+        <div class="container">
+            <div class="cart-header">
+                <h2 class="section-title">Tu Carrito</h2>
+                <button class="close-cart" onclick="hideCart()">✕</button>
+            </div>
+            
+            <div class="cart-content" id="cart-content">
+                <!-- Cart items will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand">
+                        <span class="brand-icon">🌱</span>
+                        <span class="brand-text">GreenWear</span>
+                    </div>
+                    <p>Ropa ecológica para toda la familia. 100% algodón, producción ética y respeto por el planeta.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Productos</h4>
+                        <a href="#catalogo">Hombres</a>
+                        <a href="#catalogo">Mujeres</a>
+                        <a href="#catalogo">Niños</a>
+                        <a href="#catalogo">Bebés</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Empresa</h4>
+                        <a href="#nosotros">Sobre Nosotros</a>
+                        <a href="#contacto">Contacto</a>
+                        <a href="#privacy">Privacidad</a>
+                        <a href="#terms">Términos</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 GreenWear. Todos los derechos reservados.</p>
+                <div class="footer-badges">
+                    <span class="footer-badge">GOTS</span>
+                    <span class="footer-badge">OEKO-TEX</span>
+                    <span class="footer-badge">Fair Trade</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <span>↑</span>
+    </button>
+
+    <!-- Chatbot Widget -->
+    <script>
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="6Zmy__kJxq--uxc0xw09S";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>
+
